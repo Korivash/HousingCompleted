@@ -106,7 +106,7 @@ Search for "Housing Completed" in your addon manager.
 
 Housing Completed includes data from:
 - [Blizzard Forums Master List](https://us.forums.blizzard.com/en/wow/t/decor-sources-master-list/2219573)
-- [Wowhead Housing Database](https://www.wowhead.com/guide/housing)
+- [Wowhead Decor Gallery](https://www.wowhead.com/decor-gallery)
 - Community contributions
 
 ### Expansion Coverage
@@ -159,7 +159,7 @@ local vendor = HousingCompleted:GetVendorByName("Vendor Name")
 
 ## Contributing
 
-Contributions are welcome! Here's how you can help:
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. Here's how you can help:
 
 ### Reporting Issues
 1. Check existing issues first
